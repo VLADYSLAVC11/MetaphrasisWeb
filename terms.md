@@ -90,7 +90,7 @@ to build a voice product of your own.
 
 The Free plan shows ads from Google. We do not choose or endorse the products
 they advertise. You can report an inappropriate ad from the app, under
-Settings › Privacy & Security › Report an Ad, or on our
+Settings › Usage and Plan › Report an Ad, or on our
 [Support]({{ '/support/#report-an-ad' | relative_url }}) page. Offline, Basic
 and Premium show no ads.
 

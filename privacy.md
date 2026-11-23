@@ -172,8 +172,8 @@ are asked whether Google may use their data for personalised ads, and users in
 US states with privacy laws are shown the matching notice. Then iOS asks
 whether the app may track you. Google receives the advertising identifier only
 if you allow it. Without it, you still see ads, just less relevant ones. You
-can change your choices at any time in the app under Settings › Privacy &
-Security › Ad Privacy Choices, and in iOS under Settings › Privacy & Security ›
+can change your choices at any time in the app under Settings › Usage and
+Plan › Ad Privacy Choices, and in iOS under Settings › Privacy & Security ›
 Tracking.
 
 Ads are limited to those suitable for general audiences. Google handles this
@@ -271,8 +271,8 @@ the European Commission's Standard Contractual Clauses.
 ## Your choices and rights
 
 Deleting the app removes its data from your device. Remove your API keys first
-in Settings › Privacy & Security: iOS can keep Keychain items after an app is
-deleted.
+— DeepL and Google in Settings › Translation, ElevenLabs in Settings › Voices:
+iOS can keep Keychain items after an app is deleted.
 
 Depending on where you live, you may have the right to access, correct or
 delete personal data held about you, to object to or restrict its use, and to
@@ -287,7 +287,7 @@ you live; in Ukraine, the Ukrainian Parliament Commissioner for Human Rights.
 
 **US state privacy rights.** Some US state laws treat the ads on the Free plan
 as "sharing" personal information for targeted advertising. You can opt out in
-the app under Settings › Privacy & Security › Ad Privacy Choices, or by not
+the app under Settings › Usage and Plan › Ad Privacy Choices, or by not
 allowing tracking. Offline, Basic and Premium share nothing for advertising.
 
 ## Children

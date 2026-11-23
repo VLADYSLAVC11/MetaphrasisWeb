@@ -64,8 +64,8 @@ voices for each language.
 ### Why do DeepL and Google need my own API key?
 
 They are paid services, billed to your own account with them. Metaphrasis adds
-nothing to their price. Add a key in Settings › Privacy & Security, then choose
-the order the engines are tried in under Settings › Translation.
+nothing to their price. Add a key at the bottom of Settings › Translation, then
+choose which engine translates at the top of the same screen.
 
 ### Can translations be read in my own voice?
 
