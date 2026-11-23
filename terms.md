@@ -124,6 +124,9 @@ Besides Metaphrasis Cloud, some features rely on services we do not control:
 - **DeepL** and **Google** translate only if you add your own API key. You need
   your own account with them, their terms apply to your use of them, and any
   charges for it are between you and them. Keep your keys private.
+- **ElevenLabs** reads aloud in a voice of your own account only if you add
+  your own ElevenLabs API key. The same applies: your account, their terms,
+  your charges. Use only voices you have the right to use, such as your own.
 
 We are not responsible for these services' availability, accuracy or changes.
 

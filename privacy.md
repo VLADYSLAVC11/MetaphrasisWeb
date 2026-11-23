@@ -30,6 +30,8 @@ Metaphrasis Cloud, and this website.
   exists.
 - **Free** shows ads from Google, which receives what an ad needs, never
   what you translate or say.
+- With **your own key** for DeepL, Google or ElevenLabs, your text goes
+  straight to that service, under your account, never through us.
 - A **Private** conversation never uses any cloud service.
 
 </div>
@@ -90,6 +92,20 @@ How DeepL or Google store and use that text depends on your agreement with
 them, including the plan your key belongs to. See the
 [DeepL Privacy Policy](https://www.deepl.com/privacy) and the
 [Google Cloud Privacy Notice](https://cloud.google.com/terms/cloud-privacy-notice).
+
+### Your own voice with your own ElevenLabs key (optional)
+
+This is off unless you add your own ElevenLabs API key in Settings › Voices,
+agree to what is sent, and choose one of your voices for a language. The text
+to be read aloud in that voice is then sent from your device directly to
+ElevenLabs, under your own account, and the audio comes straight back. It does
+not pass through us, and we never see it or the key. The voice itself is one
+you made in your ElevenLabs account: Metaphrasis never records, uploads or
+creates a voice. Saving a key lists your account's voices to check that it
+works. A Private conversation never uses it.
+
+How ElevenLabs stores and uses that text depends on your agreement with them;
+see the [ElevenLabs Privacy Policy](https://elevenlabs.io/privacy-policy).
 
 ### Metaphrasis Cloud (Basic and Premium)
 
@@ -205,6 +221,7 @@ subscription's.
 | Fly.io | hosting our server | Basic and Premium; for Offline, only the App Store's subscription record |
 | Google Drive | language pack and model downloads | when you download one |
 | DeepL, Google Cloud Translation | translation under your own key | only if you add one |
+| ElevenLabs | reading aloud in your own voice, under your own key | only if you add one |
 | GitHub | hosting this website | when you visit it |
 
 We do not sell information about you. The only information shared for

@@ -67,6 +67,15 @@ They are paid services, billed to your own account with them. Metaphrasis adds
 nothing to their price. Add a key in Settings › Privacy & Security, then choose
 the order the engines are tried in under Settings › Translation.
 
+### Can translations be read in my own voice?
+
+Yes, on any plan, with your own ElevenLabs account. Clone your voice at
+elevenlabs.io (cloning needs a paid ElevenLabs plan), create an API key there
+with the Text to Speech and Voices (read) permissions, and add it in Settings ›
+Voices. Then choose your voice for each language. ElevenLabs reads it in
+languages you don't speak too. The text goes from your iPhone straight to
+ElevenLabs and is charged to your account; it never passes through us.
+
 ### Metaphrasis can't hear me
 
 Check that it has access to the microphone and to speech recognition, in the

@@ -27,7 +27,7 @@ recognises speech, translates and reads aloud in the cloud.
       <div><dt>Speech recognition</dt><dd>Apple speech recognition</dd></div>
       <div><dt>Translation</dt><dd>On your iPhone, and DeepL or Google with your own API key</dd></div>
       <div><dt>Conversation</dt><dd>On one phone, through its speaker, a minute at a time</dd></div>
-      <div><dt>Read aloud</dt><dd>Apple voices</dd></div>
+      <div><dt>Read aloud</dt><dd>Apple voices, and your own cloned voice with your own ElevenLabs key</dd></div>
       <div><dt>Camera</dt><dd>Photograph text and translate it</dd></div>
       <div><dt>Ads</dt><dd>Before each conversation, and after every 10th translation</dd></div>
       <div class="price"><dt>1 week</dt><dd><strong>Free</strong></dd></div>
@@ -44,7 +44,7 @@ recognises speech, translates and reads aloud in the cloud.
       <div><dt>Speech recognition</dt><dd>Also the Metaphrasis speech engine on your iPhone, unlimited</dd></div>
       <div><dt>Translation</dt><dd>On your iPhone, and DeepL or Google with your own API key</dd></div>
       <div><dt>Conversation</dt><dd>Unlimited, on one phone or two, with or without AirPods</dd></div>
-      <div><dt>Read aloud</dt><dd>Apple voices</dd></div>
+      <div><dt>Read aloud</dt><dd>Apple voices, and your own cloned voice with your own ElevenLabs key</dd></div>
       <div><dt>Camera</dt><dd>Photograph text and translate it</dd></div>
       <div><dt>Ads</dt><dd>None</dd></div>
       <div class="price"><dt>1 week</dt><dd><strong>$2.99</strong></dd></div>
@@ -61,7 +61,7 @@ recognises speech, translates and reads aloud in the cloud.
       <div><dt>Speech recognition</dt><dd>Everything in Offline, and Metaphrasis Cloud in conversations</dd></div>
       <div><dt>Translation</dt><dd>Also Metaphrasis Cloud</dd></div>
       <div><dt>Conversation</dt><dd>Unlimited, on one phone or two, with or without AirPods</dd></div>
-      <div><dt>Read aloud</dt><dd>Apple voices</dd></div>
+      <div><dt>Read aloud</dt><dd>Apple voices, and your own cloned voice with your own ElevenLabs key</dd></div>
       <div><dt>Camera</dt><dd>Photograph text and translate it</dd></div>
       <div><dt>Ads</dt><dd>None</dd></div>
       <div class="price"><dt>1 week</dt><dd><strong>$4.99</strong><span>30 min of cloud speech</span><span>~140k words translated</span></dd></div>
