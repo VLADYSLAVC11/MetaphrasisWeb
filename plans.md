@@ -2,7 +2,8 @@
 layout: default
 title: Plans
 permalink: /plans/
-description: Metaphrasis is free to use. Basic and Premium add Metaphrasis Cloud for speech, translation and voice.
+main_class: page plans-page
+description: Metaphrasis is free to use. Offline removes the ads and limits on your iPhone. Basic and Premium add Metaphrasis Cloud for speech, translation and voice.
 ---
 {%- comment -%}
 The prices and amounts below are copied by hand from the server's
@@ -12,7 +13,8 @@ server is retuned, change them here too. See README.md.
 
 # Plans
 
-Metaphrasis is free to use. Basic and Premium add Metaphrasis Cloud, which
+Metaphrasis is free to use. Offline removes the ads and the limits, and keeps
+everything on your iPhone. Basic and Premium add Metaphrasis Cloud, which
 recognises speech, translates and reads aloud in the cloud.
 
 <div class="plans">
@@ -33,13 +35,30 @@ recognises speech, translates and reads aloud in the cloud.
     </dl>
   </section>
 
+  <section class="plan" aria-labelledby="plan-offline">
+    <header>
+      <h2 id="plan-offline">Offline</h2>
+      <p class="plan-tagline">Everything on your iPhone. Nothing on our servers.</p>
+    </header>
+    <dl>
+      <div><dt>Speech recognition</dt><dd>Also the Metaphrasis speech engine on your iPhone, unlimited</dd></div>
+      <div><dt>Translation</dt><dd>On your iPhone, and DeepL or Google with your own API key</dd></div>
+      <div><dt>Conversation</dt><dd>Unlimited, on one phone or two, with or without AirPods</dd></div>
+      <div><dt>Read aloud</dt><dd>Apple voices</dd></div>
+      <div><dt>Camera</dt><dd>Photograph text and translate it</dd></div>
+      <div><dt>Ads</dt><dd>None</dd></div>
+      <div class="price"><dt>1 week</dt><dd><strong>$2.99</strong></dd></div>
+      <div class="price"><dt>1 month</dt><dd><strong>$4.99</strong></dd></div>
+    </dl>
+  </section>
+
   <section class="plan featured" aria-labelledby="plan-basic">
     <header>
       <h2 id="plan-basic">Basic</h2>
-      <p class="plan-tagline">No ads, unlimited conversations, cloud translation</p>
+      <p class="plan-tagline">Everything in Offline, and Metaphrasis Cloud</p>
     </header>
     <dl>
-      <div><dt>Speech recognition</dt><dd>Also the Metaphrasis speech engine on your iPhone, unlimited, and Metaphrasis Cloud in conversations</dd></div>
+      <div><dt>Speech recognition</dt><dd>Everything in Offline, and Metaphrasis Cloud in conversations</dd></div>
       <div><dt>Translation</dt><dd>Also Metaphrasis Cloud</dd></div>
       <div><dt>Conversation</dt><dd>Unlimited, on one phone or two, with or without AirPods</dd></div>
       <div><dt>Read aloud</dt><dd>Apple voices</dd></div>
@@ -70,6 +89,7 @@ recognises speech, translates and reads aloud in the cloud.
 
 <ul class="plan-notes">
   <li>New subscribers get a 3-day free trial of Basic monthly, once per Apple ID. It includes 15 minutes of cloud speech and ~70k words translated, and becomes the $9.99 month unless you cancel at least 24 hours before it ends.</li>
+  <li>Offline has no free trial and no allowances: everything it includes runs on your iPhone, without limit.</li>
   <li>Plans renew automatically until you cancel them in the App Store.</li>
   <li>Allowances start again with each week or month. What is left does not carry over.</li>
   <li>Basic's cloud speech is for conversations only. Premium's works everywhere in the app.</li>

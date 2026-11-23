@@ -13,7 +13,7 @@ so **they must never change**:
 | `/privacy/` | Privacy Policy | `privacy.md` |
 | `/terms/` | Terms of Use | `terms.md` |
 | `/support/` | Support | `support.md` |
-| `/plans/` | Free, Basic and Premium, with prices | `plans.md` |
+| `/plans/` | Free, Offline, Basic and Premium, with prices | `plans.md` |
 | `/releases/` | release notes; `#1.0` jumps to a version | `releases.html` + `_data/releases.yml` |
 
 The design reasons are in the app repository's

@@ -22,7 +22,8 @@ Mostly. Translation works offline once the languages it needs are on your
 iPhone, and speech recognition works offline for languages your iPhone can
 recognise on its own. Camera translation always works offline. Metaphrasis
 Cloud, DeepL and Google need a connection, as does any language that is not
-downloaded yet.
+downloaded yet. The Offline plan includes everything that runs on your iPhone,
+without ads or limits, and nothing that needs Metaphrasis Cloud.
 
 ### How do I add a language?
 
@@ -43,8 +44,8 @@ nearby conversation**. The first phone asks whether to let it join; check that
 both screens show the same code, then allow it.
 
 Allow Local Network access when iOS asks: that is how the phones find each
-other. Conversations across two phones, and with AirPods, need Basic or
-Premium.
+other. Conversations across two phones, and with AirPods, need a paid plan:
+Offline, Basic or Premium.
 
 ### What is a Private conversation?
 
@@ -73,8 +74,8 @@ iPhone's Settings app under Metaphrasis.
 
 ## Plans and subscriptions
 
-The [Plans]({{ '/plans/' | relative_url }}) page compares Free, Basic and
-Premium.
+The [Plans]({{ '/plans/' | relative_url }}) page compares Free, Offline,
+Basic and Premium.
 
 ### How do I subscribe, change or cancel a plan?
 
@@ -87,7 +88,7 @@ the period you paid for.
 
 New subscribers can try Basic free for 3 days, once per Apple ID. Cancel at
 least 24 hours before the trial ends if you don't want it to become a paid
-Basic monthly subscription.
+Basic monthly subscription. Offline has no free trial.
 
 ### I bought a plan but the app still shows Free
 
@@ -101,7 +102,8 @@ Refunds are made by Apple. Request one at
 
 ### My allowance ran out
 
-Settings › Usage and Plan shows how much of each allowance is left. When one
+Settings › Usage and Plan shows how much of each Basic or Premium allowance
+is left. Offline has none: everything it includes runs on your iPhone. When one
 runs out, Metaphrasis uses the engines on your iPhone until the plan renews,
 and Metaphrasis Cloud comes back on its own then.
 

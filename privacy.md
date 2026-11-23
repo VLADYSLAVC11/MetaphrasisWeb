@@ -25,6 +25,9 @@ Metaphrasis Cloud, and this website.
 - **Basic and Premium** add Metaphrasis Cloud. When you use it, your text or
   voice goes to the service doing the work (Google, Deepgram or ElevenLabs).
   Our server keeps how much you used, never what you said or translated.
+- **Offline** uses no cloud service of ours and shows no ads. The app sends
+  our server nothing; we learn only from the App Store that the subscription
+  exists.
 - **Free** shows ads from Google, which receives what an ad needs, never
   what you translate or say.
 - A **Private** conversation never uses any cloud service.
@@ -91,9 +94,9 @@ them, including the plan your key belongs to. See the
 ### Metaphrasis Cloud (Basic and Premium)
 
 Metaphrasis Cloud is our own service. It adds cloud speech recognition,
-translation and voices to a paid plan. It is used only on a paid plan, never
-in a Private conversation, and each part can be turned off in the app's
-Settings.
+translation and voices to Basic and Premium. It is used only on those plans,
+never on Offline and never in a Private conversation, and each part can be
+turned off in the app's Settings.
 
 **How it knows your plan.** There is no sign-in. The app proves your
 subscription with the signed transaction the App Store gave it, and proves
@@ -140,8 +143,8 @@ Germany.
 
 ### Ads on the Free plan
 
-The Free plan shows ads from Google AdMob. Basic and Premium do not load
-Google's ad software at all.
+The Free plan shows ads from Google AdMob. Offline, Basic and Premium do not
+load Google's ad software at all.
 
 To show and measure ads, Google receives this device's identifiers, its
 approximate location from its IP address, how ads are seen and tapped, and
@@ -185,7 +188,10 @@ who drops out can rejoin, and stops when the conversation ends.
 Subscriptions are bought, renewed, cancelled and refunded through the App
 Store. Apple handles the payment, and we never see your name, email address or
 payment details. We receive only the transaction information described under
-Metaphrasis Cloud.
+Metaphrasis Cloud. For an Offline subscription the app sends us nothing at all;
+the App Store tells our server the subscription's transaction number, which
+product it is and when it expires, and we keep that as we keep any
+subscription's.
 
 ## Who else handles your information
 
@@ -196,7 +202,7 @@ Metaphrasis Cloud.
 | Deepgram | Metaphrasis Cloud speech recognition | Basic and Premium, with cloud speech on |
 | ElevenLabs | Metaphrasis Cloud voices | Premium, with cloud voices on |
 | Google (AdMob) | ads | Free |
-| Fly.io | hosting our server | Basic and Premium |
+| Fly.io | hosting our server | Basic and Premium; for Offline, only the App Store's subscription record |
 | Google Drive | language pack and model downloads | when you download one |
 | DeepL, Google Cloud Translation | translation under your own key | only if you add one |
 | GitHub | hosting this website | when you visit it |
@@ -265,7 +271,7 @@ you live; in Ukraine, the Ukrainian Parliament Commissioner for Human Rights.
 **US state privacy rights.** Some US state laws treat the ads on the Free plan
 as "sharing" personal information for targeted advertising. You can opt out in
 the app under Settings › Privacy & Security › Ad Privacy Choices, or by not
-allowing tracking. Basic and Premium share nothing for advertising.
+allowing tracking. Offline, Basic and Premium share nothing for advertising.
 
 ## Children
 

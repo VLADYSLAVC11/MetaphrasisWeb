@@ -24,12 +24,14 @@ conflict, the Standard EULA applies.
 
 ## Plans and subscriptions
 
-Metaphrasis has three plans, compared on the [Plans]({{ '/plans/' | relative_url }})
+Metaphrasis has four plans, compared on the [Plans]({{ '/plans/' | relative_url }})
 page:
 
 - **Free**, which shows ads and limits conversations to one phone and a minute
   at a time.
-- **Basic** and **Premium**, each sold as a weekly or a monthly subscription.
+- **Offline**, **Basic** and **Premium**, each sold as a weekly or a monthly
+  subscription. Offline includes only what runs on your device, and no
+  Metaphrasis Cloud.
 
 Subscriptions are bought through the App Store and charged to your Apple ID
 when you confirm the purchase. **A subscription renews automatically** at the
@@ -53,7 +55,7 @@ require.
 
 ## Allowances
 
-Each paid period includes the amounts of Metaphrasis Cloud listed on the
+Each Basic or Premium period includes the amounts of Metaphrasis Cloud listed on the
 [Plans]({{ '/plans/' | relative_url }}) page: minutes of cloud speech
 recognition, words translated, and, on Premium, characters read aloud by cloud
 voices. They are reset at the start of each period, and what is left does not
@@ -89,8 +91,8 @@ to build a voice product of your own.
 The Free plan shows ads from Google. We do not choose or endorse the products
 they advertise. You can report an inappropriate ad from the app, under
 Settings › Privacy & Security › Report an Ad, or on our
-[Support]({{ '/support/#report-an-ad' | relative_url }}) page. Basic and Premium
-show no ads.
+[Support]({{ '/support/#report-an-ad' | relative_url }}) page. Offline, Basic
+and Premium show no ads.
 
 ## Translations are machine-made
 
