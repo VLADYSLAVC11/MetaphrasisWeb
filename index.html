@@ -1,15 +1,29 @@
 ---
 layout: default
 main_class: home
-description: Speak, type or photograph text, and Metaphrasis translates between 20 languages — on your iPhone wherever it can.
+description: Speak, type or photograph text, and Metaphrasis will do all the translation work for you.
 ---
 <section class="hero">
-  <picture>
-    <source srcset="{{ '/assets/icon-256-dark.png' | relative_url }}" media="(prefers-color-scheme: dark)">
-    <img src="{{ '/assets/icon-256.png' | relative_url }}" alt="Metaphrasis icon" width="128" height="128">
-  </picture>
+  <div class="hero-icon">
+    <picture>
+      <source srcset="{{ '/assets/icon-256-dark.png' | relative_url }}" media="(prefers-color-scheme: dark)">
+      <img src="{{ '/assets/icon-256.png' | relative_url }}" alt="Metaphrasis icon" width="128" height="128">
+    </picture>
+  </div>
+  {% comment %} The app's welcome page (WelcomePage.swift): the same greetings, in the
+  same order. site.css times the loop for eight of them. {% endcomment %}
+  <p class="greeting" role="img" aria-label="Hello">
+    <span lang="en">Hello</span>
+    <span lang="el">Γεια σας</span>
+    <span lang="es">Hola</span>
+    <span lang="fr">Bonjour</span>
+    <span lang="uk">Привіт</span>
+    <span lang="zh-Hans">你好</span>
+    <span lang="ja">こんにちは</span>
+    <span lang="it">Ciao</span>
+  </p>
   <h1>Metaphrasis</h1>
-  <p class="tagline">Speak, type or photograph text, and Metaphrasis translates between 20 languages — on your iPhone wherever it can.</p>
+  <p class="tagline">Speak, type or photograph text, and Metaphrasis will do all the translation work for you.</p>
   {% if site.metaphrasis.app_store_url != "" %}
     <a class="store" href="{{ site.metaphrasis.app_store_url }}">Download on the App Store</a>
   {% else %}
