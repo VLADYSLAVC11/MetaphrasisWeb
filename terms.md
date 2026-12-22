@@ -42,11 +42,11 @@ manage or cancel a subscription in your App Store account settings, or in the
 app under Settings › Usage and Plan › Manage Subscription. Cancelling stops the
 next renewal; the plan stays until the end of the period already paid for.
 
-**Free trial.** New subscribers may be offered a 3-day free trial of Basic
-monthly, once per Apple ID. Unless you cancel at least 24 hours before the
-trial ends, it becomes a paid Basic monthly subscription and your Apple ID is
-charged. The trial includes smaller allowances than a paid month, listed on
-the Plans page.
+**Free trial.** New subscribers may be offered a 3-day free trial of Basic,
+weekly or monthly, once per Apple ID. Unless you cancel at least 24 hours
+before the trial ends, it becomes the paid Basic subscription you chose and
+your Apple ID is charged. The trial includes smaller allowances than the paid
+subscription, listed on the Plans page.
 
 **Refunds** are handled by Apple under its own rules: request one at
 [reportaproblem.apple.com](https://reportaproblem.apple.com). **Price changes**

@@ -58,41 +58,40 @@ recognises speech, translates and reads aloud in the cloud.
       <p class="plan-tagline">Everything in Offline, and Metaphrasis Cloud</p>
     </header>
     <dl>
-      <div><dt>Speech recognition</dt><dd>Everything in Offline, and Metaphrasis Cloud in conversations</dd></div>
+      <div><dt>Speech recognition</dt><dd>Everything in Offline, and Metaphrasis Cloud</dd></div>
       <div><dt>Translation</dt><dd>Also Metaphrasis Cloud</dd></div>
       <div><dt>Conversation</dt><dd>Unlimited, on one phone or two, with or without AirPods</dd></div>
       <div><dt>Read aloud</dt><dd>Apple voices, and your own cloned voice with your own ElevenLabs key</dd></div>
       <div><dt>Camera</dt><dd>Photograph text and translate it</dd></div>
       <div><dt>Ads</dt><dd>None</dd></div>
-      <div class="price"><dt>1 week</dt><dd><strong>$4.99</strong><span>30 min of cloud speech</span><span>~140k words translated</span></dd></div>
-      <div class="price"><dt>1 month</dt><dd><strong>$9.99</strong><span>2 h of cloud speech</span><span>~475k words translated</span></dd></div>
+      <div class="price"><dt>1 week</dt><dd><strong>$4.99</strong><span>1 h of cloud speech</span><span>~95k words translated</span></dd></div>
+      <div class="price"><dt>1 month</dt><dd><strong>$9.99</strong><span>4 h of cloud speech</span><span>~285k words translated</span></dd></div>
     </dl>
   </section>
 
   <section class="plan" aria-labelledby="plan-premium">
     <header>
       <h2 id="plan-premium">Premium</h2>
-      <p class="plan-tagline">Cloud speech everywhere, the cloud voice, larger allowances</p>
+      <p class="plan-tagline">Cloud voices and larger allowances</p>
     </header>
     <dl>
-      <div><dt>Speech recognition</dt><dd>Everything in Basic, and Metaphrasis Cloud everywhere</dd></div>
+      <div><dt>Speech recognition</dt><dd>Metaphrasis Cloud, with a larger allowance</dd></div>
       <div><dt>Translation</dt><dd>Metaphrasis Cloud, with a larger allowance</dd></div>
       <div><dt>Conversation</dt><dd>Unlimited, on one phone or two, with or without AirPods</dd></div>
       <div><dt>Read aloud</dt><dd>Also Metaphrasis Cloud voices: four natural voices for each language</dd></div>
       <div><dt>Camera</dt><dd>Photograph text and translate it</dd></div>
       <div><dt>Ads</dt><dd>None</dd></div>
-      <div class="price"><dt>1 week</dt><dd><strong>$11.99</strong><span>5 h of cloud speech</span><span>~240k words translated</span><span>~45 min of cloud voices</span></dd></div>
-      <div class="price"><dt>1 month</dt><dd><strong>$19.99</strong><span>12 h of cloud speech</span><span>~700k words translated</span><span>~2 h of cloud voices</span></dd></div>
+      <div class="price"><dt>1 week</dt><dd><strong>$11.99</strong><span>5 h of cloud speech</span><span>~165k words translated</span><span>~55 min of cloud voices</span></dd></div>
+      <div class="price"><dt>1 month</dt><dd><strong>$19.99</strong><span>12 h of cloud speech</span><span>~475k words translated</span><span>~2.5 h of cloud voices</span></dd></div>
     </dl>
   </section>
 </div>
 
 <ul class="plan-notes">
-  <li>New subscribers get a 3-day free trial of Basic monthly, once per Apple ID. It includes 15 minutes of cloud speech and ~70k words translated, and becomes the $9.99 month unless you cancel at least 24 hours before it ends.</li>
+  <li>New subscribers get a 3-day free trial of Basic, weekly or monthly, once per Apple ID. It includes 15 minutes of cloud speech and ~70k words translated, and becomes the $4.99 week or the $9.99 month you chose unless you cancel at least 24 hours before it ends.</li>
   <li>Offline has no free trial and no allowances: everything it includes runs on your iPhone, without limit.</li>
   <li>Plans renew automatically until you cancel them in the App Store.</li>
   <li>Allowances start again with each week or month. What is left does not carry over.</li>
-  <li>Basic's cloud speech is for conversations only. Premium's works everywhere in the app.</li>
   <li>Prices are US prices. The App Store shows the price in your country.</li>
   <li>When an allowance runs out, the engines on your iPhone take over until the plan renews.</li>
 </ul>

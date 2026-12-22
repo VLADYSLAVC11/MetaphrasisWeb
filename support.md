@@ -96,8 +96,8 @@ the period you paid for.
 ### How does the free trial work?
 
 New subscribers can try Basic free for 3 days, once per Apple ID. Cancel at
-least 24 hours before the trial ends if you don't want it to become a paid
-Basic monthly subscription. Offline has no free trial.
+least 24 hours before the trial ends if you don't want it to become the paid
+Basic subscription you chose, weekly or monthly. Offline has no free trial.
 
 ### I bought a plan but the app still shows Free
 
@@ -116,10 +116,11 @@ is left. Offline has none: everything it includes runs on your iPhone. When one
 runs out, Metaphrasis uses the engines on your iPhone until the plan renews,
 and Metaphrasis Cloud comes back on its own then.
 
-### How do I turn on cloud speech recognition?
+### How do I turn cloud speech recognition on or off?
 
-On Basic or Premium, turn on **Metaphrasis Cloud** in Settings › Speech
-Recognition. Basic uses it in conversations; Premium everywhere in the app.
+On Basic and Premium it is on from the start, in translation and in
+conversations. Switch **Metaphrasis Cloud** off, or on again, in Settings ›
+Speech Recognition. A Private conversation never uses it.
 
 ## Report an ad {#report-an-ad}
 

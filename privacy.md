@@ -25,9 +25,10 @@ Metaphrasis Cloud, and this website.
 - **Basic and Premium** add Metaphrasis Cloud. When you use it, your text or
   voice goes to the service doing the work (Google, Deepgram or ElevenLabs).
   Our server keeps how much you used, never what you said or translated.
-- **Offline** uses no cloud service of ours and shows no ads. The app sends
-  our server nothing; we learn only from the App Store that the subscription
-  exists.
+- **Offline** uses no cloud translation, speech or voices of ours and shows no
+  ads. We learn from the App Store that the subscription exists.
+- **On every plan**, the app asks our server when you download a language pack
+  or speech model. That request never contains what you say or translate.
 - **Free** shows ads from Google, which receives what an ad needs, never
   what you translate or say.
 - With **your own key** for DeepL, Google or ElevenLabs, your text goes
@@ -111,8 +112,8 @@ see the [ElevenLabs Privacy Policy](https://elevenlabs.io/privacy-policy).
 
 Metaphrasis Cloud is our own service. It adds cloud speech recognition,
 translation and voices to Basic and Premium. It is used only on those plans,
-never on Offline and never in a Private conversation, and each part can be
-turned off in the app's Settings.
+never on Offline and never in a Private conversation. Each part your plan
+includes is on from the start, and can be turned off in the app's Settings.
 
 **How it knows your plan.** There is no sign-in. The app proves your
 subscription with the signed transaction the App Store gave it, and proves
@@ -128,10 +129,11 @@ Google's paid service, under which Google does not use it to improve its
 products. Google may keep it for a limited time to detect abuse, under its
 [Gemini API terms](https://ai.google.dev/gemini-api/terms).
 
-**Cloud speech recognition** is off until you turn on **Metaphrasis Cloud**
-in Settings › Speech Recognition. While it is on, what you say is streamed
-from your device directly to Deepgram's servers in the EU, from the moment a
-voice is heard until the microphone closes. Our server only gives your
+**Cloud speech recognition** is on from the start on Basic and Premium. To
+turn it off, switch off **Metaphrasis Cloud** in Settings › Speech
+Recognition. While it is on, what you say, in translation and in
+conversations, is streamed from your device directly to Deepgram's servers in
+the EU, from the moment a voice is heard until the microphone closes. Our server only gives your
 device a short-lived permission to connect, and learns how long the session
 ran. It never receives the audio or its transcript. The app opts out of
 Deepgram using the audio to improve its models. See the
@@ -182,9 +184,25 @@ data under its [Privacy Policy](https://policies.google.com/privacy); see also
 
 ### Language pack and speech model downloads
 
-Metaphrasis language packs and speech models are downloaded from the file host
-we publish them on (Google Drive at present). As with any download, the host
-sees your device's IP address. Nothing else about you is sent.
+Metaphrasis language packs and speech models are stored with Cloudflare. On
+every plan, Free and Offline included, the app first asks our server for the
+download links. It says which pack or model it wants, and proves it is the
+genuine Metaphrasis app with Apple's App Attest. Our server keeps the device
+key App Attest created and when the device was last seen, until 12 months
+after that. It counts how often each model is downloaded, but not by which
+device.
+
+The files then come straight from Cloudflare. As with any download, the host
+sees your device's IP address. See the
+[Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/).
+
+### Other requests to our server
+
+On any plan, the app may ask our server for the list of cloud voices in a
+language and their recorded previews, when you look at voices in the app, and
+whether the server can be reached, when your connection seems weak. Like
+any request, these carry your device's IP address, which our server does not
+record. They contain nothing else about you, and nothing you say or translate.
 
 ### Conversations across two phones
 
@@ -204,8 +222,8 @@ who drops out can rejoin, and stops when the conversation ends.
 Subscriptions are bought, renewed, cancelled and refunded through the App
 Store. Apple handles the payment, and we never see your name, email address or
 payment details. We receive only the transaction information described under
-Metaphrasis Cloud. For an Offline subscription the app sends us nothing at all;
-the App Store tells our server the subscription's transaction number, which
+Metaphrasis Cloud. For an Offline subscription the app sends us nothing about
+it; the App Store tells our server the subscription's transaction number, which
 product it is and when it expires, and we keep that as we keep any
 subscription's.
 
@@ -218,8 +236,8 @@ subscription's.
 | Deepgram | Metaphrasis Cloud speech recognition | Basic and Premium, with cloud speech on |
 | ElevenLabs | Metaphrasis Cloud voices | Premium, with cloud voices on |
 | Google (AdMob) | ads | Free |
-| Fly.io | hosting our server | Basic and Premium; for Offline, only the App Store's subscription record |
-| Google Drive | language pack and model downloads | when you download one |
+| Fly.io | hosting our server | Basic and Premium; on every plan, download links and the other requests described above; for Offline, also the App Store's subscription record |
+| Cloudflare | storing language packs and speech models | when you download one |
 | DeepL, Google Cloud Translation | translation under your own key | only if you add one |
 | ElevenLabs | reading aloud in your own voice, under your own key | only if you add one |
 | GitHub | hosting this website | when you visit it |
@@ -257,8 +275,8 @@ Where the EU or UK General Data Protection Regulation applies, we rely on:
 - **your consent** for personalised ads and tracking on the Free plan, which
   you can withdraw at any time as described above;
 - **our legitimate interests** in showing non-personalised ads on the Free
-  plan, and in protecting Metaphrasis Cloud from abuse (App Attest, usage
-  limits).
+  plan, and in protecting Metaphrasis Cloud and our downloads from abuse (App
+  Attest, usage limits).
 
 We also process personal data in line with the Law of Ukraine "On Personal
 Data Protection".
